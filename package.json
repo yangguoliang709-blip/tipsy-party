@@ -1,0 +1,12 @@
+{
+  "name": "tipsy-party",
+  "version": "1.0.0",
+  "description": "今晚微醺局 - 双人联机真心话大冒险 & 微醺大转盘",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
